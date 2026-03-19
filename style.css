@@ -1,0 +1,47 @@
+/* Configurações para o corpo da página */
+body {
+  background-color: darkorange; /* Define a cor de fundo como laranja escuro */
+  text-align: center;           /* Centraliza todos os elementos e textos na página */
+}
+
+/* Configurações para os títulos principais */
+h1 {
+
+  color: darkblue;        /* Cor do texto em azul escuro */
+  border-style: solid;    /* Estilo da borda: linha contínua */
+  border-color: white;    /* Cor da borda: branca */
+  border-width: 2px;      /* Espessura da borda: 2 pixels */
+  padding: 10px;          /* Espaço entre o texto e a borda interna */
+}
+
+/* Configurações para o elemento com o ID específico "nome_desenho" */
+#nome_desenho {
+  text-decoration: underline; /* Adiciona um sublinhado ao texto */
+  font-size: 40px;            /* Define o tamanho da letra como 40 pixels */
+}
+
+/* Configurações para todos os links (tags <a>) */
+a {
+  color: white;            /* Cor do texto do link: branca */
+  font-size: 20px;         /* Tamanho da letra do link */
+  border-style: solid;     /* Borda sólida ao redor do link */
+  border-color: darkblue;  /* Cor da borda: azul escuro */
+  border-width: 2px;       /* Espessura da borda */
+  padding: 10px;           /* Espaçamento interno (faz o link parecer um botão) */
+  border-radius: 20px;     /* Arredonda os cantos da borda */
+}
+
+/* Configurações para todos os parágrafos (tags <p>) */
+p {
+  color: darkred;            /* Cor do texto: vermelho escuro */
+  word-spacing: 10px;        /* Aumenta o espaço entre cada palavra */
+  font-variant: small-caps;  /* Transforma o texto em letras maiúsculas pequenas */
+  font-size: 20px;           /* Tamanho da letra */
+  font-family: Arial;        /* Define a fonte como Arial */
+}
+
+/* Configurações para elementos que usam a classe "mais_sobre_desenho" */
+.mais_sobre_desenho {
+  color: darkblue;  /* Cor do texto: azul escuro */
+  font-size: 18px;  /* Tamanho da letra: 18 pixels */
+}
